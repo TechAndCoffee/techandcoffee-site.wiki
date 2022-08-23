@@ -10,7 +10,7 @@ The Base template (`src/layouts/Base.astro`) contains the root HTML document tha
 - The `<body>` tags
 - The `<header>` tag and enclosed `<nav>` bar
 
-The navigation links for the site are currently hardcoded in this file in a list.
+Navigation links are automatically built from a [data file](./Site-data).
 
 ## The Post template
 
