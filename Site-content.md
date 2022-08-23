@@ -63,7 +63,7 @@ This renders the following:
 
 ![Screen Shot 2022-08-24 at 00 02 08](https://user-images.githubusercontent.com/29224057/186274222-9b106c19-353a-4d8e-aa6d-a9f887de795d.png)
 
-See the data page for more information.
+See the [Photo data documentation](./Site-data#photos) for more information.
 
 ### Link list component
 
@@ -82,4 +82,4 @@ This renders the following:
 
 ![Screen Shot 2022-08-24 at 00 04 33](https://user-images.githubusercontent.com/29224057/186274527-2e4001b0-6a97-40f2-a259-b7aa92329194.png)
 
-See the data page for more information.
+See the [link data documentation](Site-data#links) for more information.
