@@ -76,3 +76,30 @@ An example file might look like this:
 ```
 
 You can use link objects to populate the [LinkList](./Site-content#link-list-component) components.
+
+## Navigation links
+
+Navigation links form the routes listed on the top nav bar. If you don't add your new page here, users won't be able to find it easily!
+
+The navigation link object contains the following fields:
+
+| Field   | Data type | Required? | Description                              |
+|---------|-----------|-----------|------------------------------------------|
+| `name`  | String    | Yes       | The name of the page                     |
+| `route` | String    | Yes       | The relative of the page (e.g. `/about`) |
+
+
+An example file might look like this:
+
+```json
+[
+   {
+      "name": "Home",
+      "route": "/"
+   },
+   {
+      "name": "About",
+      "route": "/about"
+   }
+]
+```
