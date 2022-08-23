@@ -7,7 +7,7 @@ Astro templates form the foundation of the content on the website. Unless you wa
 The Base template (`src/layouts/Base.astro`) contains the root HTML document that renders on each page of the site. This contains:
 
 - The `<head>` tags
-- The `<body`> tags
+- The `<body>` tags
 - The `<header>` tag and enclosed `<nav>` bar
 
 The navigation links for the site are currently hardcoded in this file in a list.
