@@ -1,4 +1,4 @@
-This repo contains all the tools you need to start hacking on the T&C website from your very own computer. All you need is an editor, a [yarn](https://yarnpkg.com/) installation, and a real good attitude!
+This repo contains all the tools you need to start hacking on the T&C website from your very own computer. All you need is an editor, a [pnpm](https://pnpm.io/) installation, and a real good attitude!
 
 ## Clone the repository
 
