@@ -7,7 +7,7 @@ To start working with T&C on your machine, you need to clone the repository. Run
 > **Note**: Make sure you have [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) installed
 
 ```bash
-git clone https://github.com/Sporiff/techandcoffee-site
+git clone https://github.com/TechAndCoffee/techandcoffee-site
 ```
 
 This downloads the source code into a folder named `techandcoffee-site`. Change to this directory to run the following commands.
